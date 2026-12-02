@@ -8,7 +8,7 @@ Digital GreenWall is a high-fidelity, fully interactive prototype that helps sch
 
 | | Link |
 |---|---|
-| 🚀 **Live app (Streamlit)** | `https://iadai2032505556-dhwananbhatt.streamlit.app/` ⏳ *(pending deploy: app is ready for Streamlit Community Cloud, `app.py` entry point)* |
+| 🚀 **Live app (Streamlit)** | [iadai2032505556-dhwananbhatt.streamlit.app](https://iadai2032505556-dhwananbhatt.streamlit.app/) ✅ |
 | 🌐 **Live app (GitHub Pages, full-screen, camera-enabled)** | https://dhwanan722.github.io/IADAI2032505556-DhwananBhatt/ |
 | 📦 **Repository** | https://github.com/DHWANAN722/IADAI2032505556-DhwananBhatt |
 | 🎨 **Figma prototype link** | **TODO:** *add Figma prototype link here* |
