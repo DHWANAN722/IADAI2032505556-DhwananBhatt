@@ -197,6 +197,9 @@ flowchart TD
 - A **weekly activity chart** and a **12-badge grid** (tap a badge for unlock criteria).
 
 **4. Team Missions & Leaderboard (Teams tab)**
+
+> ⚠️ **Demo data notice:** all team names (e.g. Leaf Legends, Sky Sparrows), teammate names, points, mission progress and leaderboard positions in the Teams tab are **fictional sample data**, created only to show how the feature works in this prototype. They are not real people or real results. In a real release, this section would be filled with the actual students in a class or school, with their consent.
+
 - Team hero card (Leaf Legends, Class 12-B), your weekly points vs. team points, and a weekly reset countdown.
 - **Three weekly missions** with shared progress bars and per-member contributions: *Log 40 bird sightings*, *150 plastic-free actions*, *Plant 25 seedlings together*. Completing linked challenges moves the bar. The bird mission starts at 39/40, so a tester can finish it live (+60 pts for everyone and the *Team Player* badge).
 - **Leaderboard** with *Ranks* and *Team totals* views (see the kind leaderboard below).
